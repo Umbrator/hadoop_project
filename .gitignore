@@ -1,0 +1,22 @@
+# Maven / Java
+target/
+*.class
+*.log
+*.jar
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Windows/OneDrive share (ne pas versionner dossiers montés)
+/shared_volume
+C:\Users\predator\OneDrive\Documents\hadoop_project
+
+# Optional: big files
+*.zip
+*.tar.gz
